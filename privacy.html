@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | ChatXL</title>
+  <meta name="description" content="This policy describes how the ChatXL academic prototype handles test messages and requests sent to the developer.">
+  <link rel="icon" type="image/png" href="assets/chatxl-robot.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/chatxl-logo.png" width="2172" height="724" alt="ChatXL home"></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="index.html#features">Features</a><a href="index.html#workflow">How it works</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+    </nav>
+    <span class="status">In Development</span>
+  </div></header>
+  <main id="main" class="legal wrap">
+    <p class="eyebrow"><i></i>Project information</p><h1>Privacy Policy</h1>
+    <p class="note">Last updated <time datetime="2026-12-05">5 December 2026</time></p>
+    <p class="lead">This policy describes how the ChatXL academic prototype handles test messages and requests sent to the developer.</p>
+    <section><h2>WhatsApp test messages</h2><p>Meta’s WhatsApp Cloud API forwards incoming messages and delivery updates to the prototype. It provides the sender’s WhatsApp number, message identifier, message type and text. The prototype uses these details to process the event, recognize repeated messages and address a reply. The recipient number and reply text go back to Meta for delivery.</p></section>
+    <section><h2>Attendance and spreadsheets</h2><p>Use only dummy attendance data during development. A test message can include fictional student identifiers, roll numbers, dates and attendance marks. Today these details are handled as message text. The planned Excel export would place those details into workbook rows. The current prototype generates no spreadsheets.</p></section>
+    <section><h2>Storage and security</h2><p>The developer’s console prints incoming sender numbers, message IDs, text and delivery status for troubleshooting. Recent message IDs are also held in memory until evicted or the process restarts. A restart does not erase copies in captured logs.</p><p>The backend checks signatures on incoming webhook events. Log capture, access to hosting logs, backups and their retention depend on the deployment. A retention period has yet to be established. Keep real student records and confidential material out of tests.</p></section>
+    <section><h2>Website, messaging and email providers</h2><p>These static pages have no attendance form. The web host serves the pages and may process connection information such as an IP address. WhatsApp and Meta process messaging traffic, and email providers handle correspondence sent to the developer. Each provider manages its own systems and records.</p></section>
+    <section><h2>Your choices and requests</h2><p>You can stop testing at any time. To ask what information the project holds, request a correction or raise a privacy concern, email <a href="mailto:hellochatxl@gmail.com">hellochatxl@gmail.com</a>. For removal, follow the <a href="delete-data.html">data deletion instructions</a>.</p></section>
+  </main>
+  <footer><div class="wrap">
+    <div class="footline"><a class="brand" href="index.html"><img src="assets/chatxl-logo.png" width="2172" height="724" alt="ChatXL home"></a>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="delete-data.html">Data Deletion</a><a href="index.html#contact">Contact</a></nav>
+    </div>
+    <p>© 2026 ChatXL. An academic project under development.</p>
+    <p>ChatXL is an independent academic project and is not affiliated with or endorsed by Meta, WhatsApp or Microsoft.</p>
+  </div></footer>
+</body>
+</html>
