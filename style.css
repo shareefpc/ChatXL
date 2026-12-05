@@ -181,3 +181,17 @@ footer p { font-size: .86rem; margin: .3rem 0; }
   }
   .landing .mascot { width: min(82%, 19rem); }
 }
+
+/* Bundle the homepage typeface so phones and desktops render the same weights. */
+@font-face {
+  font-family: "ChatXL Inter";
+  src: url("assets/fonts/InterVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+.landing { font-family: "ChatXL Inter", "Segoe UI", Arial, sans-serif; }
+.landing .hero h1 { font-weight: 750; letter-spacing: -.045em; }
+@media (max-width: 650px) {
+  .landing .hero h1 { font-size: clamp(2rem, 9.6vw, 2.75rem); }
+}
