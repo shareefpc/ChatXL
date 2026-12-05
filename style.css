@@ -193,5 +193,8 @@ footer p { font-size: .86rem; margin: .3rem 0; }
 .landing { font-family: "ChatXL Inter", "Segoe UI", Arial, sans-serif; }
 .landing .hero h1 { font-weight: 750; letter-spacing: -.045em; }
 @media (max-width: 650px) {
-  .landing .hero h1 { font-size: clamp(2rem, 9.6vw, 2.75rem); }
+  .landing .hero h1 { font-size: clamp(2.1rem, 10.25vw, 2.94rem); }
+  .landing .bar nav { justify-content: space-between; column-gap: .35rem; }
+  .landing .bar nav a { font-size: .8125rem; padding-block: .5rem; }
+  .landing .bar .status { font-size: .75rem; }
 }
